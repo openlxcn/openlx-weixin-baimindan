@@ -4,6 +4,8 @@
 
 **把准备好的内容交给智能体，把公众号接口调用交给长期在线的 OpenLX 网关。**
 
+> 公司主体：云南法匠科技有限公司。代码开发过程中采用 Grok 辅助编写。
+
 [![Beta](https://img.shields.io/badge/version-0.1.1%20beta-174e43)](https://github.com/openlxcn/openlx-weixin-baimindan/releases/tag/v0.1.1)
 [![CI](https://github.com/openlxcn/openlx-weixin-baimindan/actions/workflows/ci.yml/badge.svg)](https://github.com/openlxcn/openlx-weixin-baimindan/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-174e43)](LICENSE)
